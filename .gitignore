@@ -1,0 +1,15 @@
+venv/
+env/
+ENV/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.env
+config.local
+*.log
